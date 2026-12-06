@@ -1,0 +1,2 @@
+/api/*  https://YOUR-APP.base44.app/api/:splat  200
+/*      /index.html                           200
